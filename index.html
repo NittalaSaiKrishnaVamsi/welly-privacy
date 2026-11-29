@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welly – WeLearn Helper · Privacy policy</title>
+<style>
+  :root { color-scheme: light dark; --fg: #0b0b0c; --muted: #615c68; --line: #e7e1ec; --accent: #b46fd6; --bg: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f5f3f7; --muted: #a49eac; --line: #2b2830; --accent: #EAC5FA; --bg: #0b0b0c; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 Inter, -apple-system, "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -.02em; }
+  h2 { font-size: 19px; margin: 34px 0 8px; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 20px; }
+  .muted { color: var(--muted); font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 8px 0 12px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 13px; color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Welly – WeLearn Helper: privacy policy</h1>
+  <p class="muted">Last updated 29 November 2026</p>
+
+  <p>Welly is an internal tool for the WeLearn website-development team. It only works for people who sign in with a WeLearn Google account (@welearn.ae). It is not offered to the public, and it shows no ads.</p>
+
+  <h2>What Welly uses, and when</h2>
+  <table>
+    <thead><tr><th>Data</th><th>When</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Your name and work email (from Google sign-in)</td><td>When you sign in</td><td>To check you work at WeLearn, and to keep your chat history and settings separate from others'</td></tr>
+      <tr><td>Your questions and Welly's answers</td><td>When you ask</td><td>To answer, and so admins can see which questions the guidelines don't cover yet</td></tr>
+      <tr><td>Text and a screenshot of the page you're on</td><td>Only when you ask about your page ("My page" switched on)</td><td>To answer about that page, e.g. checking a Kajabi sales page</td></tr>
+      <tr><td>Files and links you add to a question</td><td>Only when you add them</td><td>To read them for that answer</td></tr>
+      <tr><td>Your voice</td><td>Only while you use the microphone or Talk mode</td><td>To turn speech into text. Recordings are not kept.</td></tr>
+      <tr><td>Kajabi access</td><td>Only if you click Connect Kajabi</td><td>To read your Kajabi pages and, when you click Create, save email drafts. Welly never publishes or sends anything.</td></tr>
+      <tr><td>Google Drive access (read-only)</td><td>Only if you allow it at sign-in</td><td>To read Google Docs and Sheets you link in a question</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Where it goes</h2>
+  <ul>
+    <li><strong>WeLearn's own Welly server.</strong> Questions, answers and settings are stored on a server run by WeLearn. Kajabi and Drive sign-ins are stored encrypted on it.</li>
+    <li><strong>AI services that write the answers.</strong> To answer, Welly sends your question and the context it needs (guideline extracts, and page text or a screenshot when you asked about your page) to the AI service chosen for that question: Google AI Studio (Gemini and Gemma models), Groq, or another AI service a WeLearn admin has added. They receive only what is needed for that one answer.</li>
+    <li><strong>Speech to text.</strong> When you speak to Welly, the recording is sent to Groq's speech-to-text service to turn it into text, then deleted from Welly's server.</li>
+    <li><strong>Web search.</strong> When a question needs the internet, the search words are sent to a search engine.</li>
+  </ul>
+  <p>Welly doesn't sell your data, share it for advertising, or use it for anything other than helping you with your WeLearn work.</p>
+
+  <h2>What stays in your browser</h2>
+  <p>Your settings (voice, speed, chosen AI model) and recent chats are kept in Chrome's storage for this extension. Signing out removes your sign-in from the browser and ends the session on the server.</p>
+
+  <h2>Keeping it safe</h2>
+  <ul>
+    <li>Only verified @welearn.ae Google accounts can sign in. Sign-in sessions can be ended by WeLearn admins at any time.</li>
+    <li>All traffic between the extension and the server is encrypted (HTTPS).</li>
+    <li>Stored sign-ins and API keys are encrypted. Only a fingerprint of each session is stored, not the session itself.</li>
+  </ul>
+
+  <h2>Deleting your data</h2>
+  <p>You can delete your own chat history in the extension (History &gt; delete). For anything else, ask a WeLearn Welly admin and it will be removed.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the date at the top changes with it.</p>
+</main>
+</body>
+</html>
